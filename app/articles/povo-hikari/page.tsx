@@ -4,7 +4,7 @@ import Breadcrumb from "../../components/Breadcrumb";
 
 const pageTitle = "povo×光回線のおすすめ組み合わせ｜セット割なしでも安い";
 const pageDescription =
-  "povoユーザーにおすすめの光回線を徹底比較。セット割がないpovoでも月額料金の安い光回線を選べばトータルコストを最小限に。GMOとくとくBB光やenひかりなど最適な組み合わせを解説します。";
+  "povoユーザーにおすすめの光回線を徹底比較。セット割がないpovoでも月額料金の安い光回線を選べばトータルコストを最小限に。GMOとくとくBB光やauひかりなど最適な組み合わせを解説します。";
 const pageUrl = "https://tsushin-navi.pages.dev/articles/povo-hikari/";
 
 export const metadata: Metadata = {
@@ -46,7 +46,7 @@ const jsonLd = {
           name: "povoにセット割はありますか？",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "いいえ、povoにはauスマートバリューを含む光回線とのセット割はありません。auのオンライン専用プランのため、セット割の対象外です。",
+            text: "いいえ、povoにはauスマートバリューを含め光回線とのセット割はありません。auのオンライン専用プランのため、セット割の対象外です。",
           },
         },
         {
@@ -54,31 +54,31 @@ const jsonLd = {
           name: "povoユーザーにおすすめの光回線は？",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "GMOとくとくBB光（マンション月額3,773円）が最もおすすめです。セット割がないpovoには、月額料金そのものが安い光回線を選ぶのがベストです。",
+            text: "GMOとくとくBB光が最もおすすめです。マンション月額3,773円と業界最安クラスで、povo（基本料0円＋トッピング）と合わせてトータルコストを最小化できます。",
           },
         },
         {
           "@type": "Question",
-          name: "povo2.0の基本料金0円と光回線の組み合わせはお得？",
+          name: "povoとauひかりの組み合わせはお得ですか？",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "povo2.0は基本料金0円でデータトッピングを都度購入する方式。自宅では光回線のWi-Fiを使い、外出時だけトッピングを購入すれば月額を大幅に抑えられます。",
+            text: "auスマートバリューが適用されないため、auひかりの月額料金がそのままかかります。速度を重視するなら選択肢になりますが、コスト重視ならGMOとくとくBB光の方がおすすめです。",
           },
         },
         {
           "@type": "Question",
-          name: "povoからUQモバイルに乗り換えた方がお得ですか？",
+          name: "povoから乗り換えた方がお得になるケースは？",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "UQモバイルならauひかりやビッグローブ光の自宅セット割で毎月最大1,100円割引。月間データ使用量が多い方はUQモバイル+セット割の方がお得になる場合があります。",
+            text: "家族でauを使っている場合、UQモバイルに乗り換えて自宅セット割を使う方がトータルでお得になるケースがあります。特に家族3人以上なら検討の価値ありです。",
           },
         },
         {
           "@type": "Question",
-          name: "povoとauひかりの組み合わせはどうですか？",
+          name: "povo2.0の基本料0円と光回線の組み合わせは最強ですか？",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "auひかりとpovoの組み合わせではセット割が適用されないため、月額料金が割高に感じます。povoユーザーにはGMOとくとくBB光やenひかりなど月額が安い光回線の方がトータルコストを抑えられます。",
+            text: "自宅では光回線のWi-Fiを使い、外出時だけpovoのトッピングを購入する使い方なら、非常にコスパが良いです。月のデータ使用量が少ない方は基本料0円＋光回線で通信費を大幅に節約できます。",
           },
         },
       ],
@@ -101,164 +101,232 @@ const hikariComparison = [
     mansion: "3,773円",
     house: "4,818円",
     speed: "260Mbps",
-    feature: "月額最安クラス・CB最大72,000円",
-    recommended: true,
+    cashback: "最大65,000円",
+    point: "月額最安クラス。セット割がないpovoユーザーにとって、純粋な料金の安さが最大のメリット。",
   },
   {
     rank: 2,
-    name: "enひかり",
-    mansion: "3,520円",
-    house: "4,620円",
-    speed: "230Mbps",
-    feature: "契約期間縛りなし・違約金0円",
-    recommended: true,
+    name: "楽天ひかり",
+    mansion: "4,180円",
+    house: "5,280円",
+    speed: "220Mbps",
+    cashback: "なし",
+    point: "楽天経済圏ユーザーならSPU+2倍でポイント還元が大きい。楽天市場をよく使う方に。",
   },
   {
     rank: 3,
-    name: "エキサイトMEC光",
-    mansion: "3,850円",
-    house: "4,950円",
-    speed: "240Mbps",
-    feature: "契約期間縛りなし・工事費無料",
-    recommended: false,
+    name: "auひかり",
+    mansion: "4,180円〜",
+    house: "5,610円",
+    speed: "520Mbps",
+    cashback: "最大82,000円",
+    point: "速度重視ならベストチョイス。キャッシュバックも高額。ただしエリア限定。",
   },
   {
     rank: 4,
-    name: "auひかり",
-    mansion: "4,180円",
-    house: "5,610円",
-    speed: "520Mbps",
-    feature: "高速だがセット割なしで割高",
-    recommended: false,
+    name: "NURO光",
+    mansion: "2,090円〜",
+    house: "5,200円",
+    speed: "580Mbps",
+    cashback: "最大45,000円",
+    point: "マンションタイプは最安。速度も最速クラス。ただしエリア・建物限定。",
   },
 ];
 
-const costSimulations = [
+const costSimulation = [
   {
-    title: "povo2.0（3GB） + GMOとくとくBB光（マンション）",
-    items: [
-      { label: "povo2.0（データ追加3GB/30日）", cost: "990円" },
-      { label: "GMOとくとくBB光（マンション）", cost: "3,773円" },
-    ],
+    label: "povo（3GB/月） + GMOとくとくBB光",
+    mobile: "990円",
+    hikari: "3,773円",
     total: "4,763円",
-    note: "自宅Wi-Fi利用で外出時のデータ使用を最小限に抑えた場合の最安構成。",
+    note: "コスト最小構成",
   },
   {
-    title: "povo2.0（20GB） + GMOとくとくBB光（戸建て）",
-    items: [
-      { label: "povo2.0（データ追加20GB/30日）", cost: "2,700円" },
-      { label: "GMOとくとくBB光（戸建て）", cost: "4,818円" },
-    ],
-    total: "7,518円",
-    note: "外出時もデータを多く使う場合。UQモバイル+セット割との比較も検討を。",
+    label: "povo（20GB/月） + GMOとくとくBB光",
+    mobile: "2,700円",
+    hikari: "3,773円",
+    total: "6,473円",
+    note: "外出も動画視聴する方",
+  },
+  {
+    label: "povo（使い放題24h） + GMOとくとくBB光",
+    mobile: "330円/日",
+    hikari: "3,773円",
+    total: "変動",
+    note: "必要な日だけトッピング",
+  },
+  {
+    label: "UQモバイル（ミニミニ4GB）+ ビッグローブ光 + 自宅セット割",
+    mobile: "1,078円",
+    hikari: "4,378円",
+    total: "5,456円",
+    note: "セット割ありの比較対象",
   },
 ];
 
 const faqs = [
   {
     q: "povoにセット割はありますか？",
-    a: "いいえ、povo2.0にはauスマートバリューやauスマートバリューmineなどの光回線セット割はありません。KDDIのオンライン専用プランのため、セット割の対象外です。光回線は月額料金そのものが安い回線を選ぶのが賢い方法です。",
+    a: "いいえ、povoにはauスマートバリューを含め光回線とのセット割はありません。auのオンライン専用プランのため、セット割の対象外です。そのため光回線は純粋に月額料金の安さで選ぶのがベストです。",
   },
   {
     q: "povoユーザーにおすすめの光回線は？",
-    a: "GMOとくとくBB光がおすすめです。マンション月額3,773円、戸建て月額4,818円と業界最安クラスで、最大72,000円のキャッシュバックもあります。契約の縛りを嫌う方にはenひかり（契約期間なし・違約金0円）も選択肢です。",
+    a: "GMOとくとくBB光が最もおすすめです。マンション月額3,773円・戸建て月額4,818円と業界最安クラスで、セット割がなくてもトータルコストを最小限に抑えられます。IPv6対応で速度も安定しています。",
   },
   {
-    q: "povo2.0の基本料金0円と光回線の組み合わせはお得？",
-    a: "非常にお得です。自宅では光回線のWi-Fiを使えば、povo2.0のデータトッピング購入を最小限に抑えられます。3GB/30日（990円）のトッピングで済むなら、光回線+povo2.0の合計で月5,000円以下に収まります。",
+    q: "povoとauひかりの組み合わせはお得ですか？",
+    a: "auスマートバリューが適用されないため料金面でのメリットは薄いですが、速度を重視するなら選択肢になります。キャッシュバック最大82,000円で初期費用を回収しやすいのも利点です。",
   },
   {
-    q: "povoからUQモバイルに乗り換えた方がお得ですか？",
-    a: "月間データ使用量やセット割の効果によります。UQモバイルのトクトクプラン（月額3,465円）にauひかりの自宅セット割（-1,100円）を適用すると月額2,365円。povo2.0の20GBトッピング（2,700円）より安くなります。ただし自宅Wi-Fi中心なら、povo2.0の3GBトッピング（990円）の方が安いです。",
+    q: "povoから乗り換えた方がお得になるケースは？",
+    a: "家族でauやUQモバイルを使っている場合、自分もUQモバイルに乗り換えて自宅セット割を使う方がトータルでお得になるケースがあります。UQモバイルのミニミニプラン（4GB）は自宅セット割適用で月額1,078円です。",
   },
   {
-    q: "povoとauひかりの組み合わせはどうですか？",
-    a: "速度は優秀（実測520Mbps）ですが、セット割が適用されないためauひかりの戸建て月額5,610円がそのままかかります。GMOとくとくBB光なら戸建て4,818円で年間約9,500円の差。速度にこだわりがなければGMOとくとくBB光の方がコスパは良いです。",
+    q: "povo2.0の基本料0円と光回線の組み合わせは最強ですか？",
+    a: "自宅では光回線のWi-Fiを使い、外出時は必要な分だけトッピングを購入する使い方は非常にコスパが良いです。月のモバイルデータが3GB以下なら、povo（990円）+ GMOとくとくBB光（3,773円）= 月額4,763円と業界最安水準になります。",
   },
 ];
 
 const relatedPages = [
-  { href: "/articles/ahamo-hikari/", label: "ahamo×光回線のおすすめ組み合わせ" },
-  { href: "/articles/linemo-hikari/", label: "LINEMO×光回線のおすすめ組み合わせ" },
+  { href: "/articles/ahamo-hikari/", label: "ahamo×光回線のおすすめ" },
+  { href: "/articles/linemo-hikari/", label: "LINEMO×光回線のおすすめ" },
   { href: "/articles/uqmobile-hikari/", label: "UQモバイル×光回線のおすすめ" },
-  { href: "/articles/cheap-sim-hikari/", label: "格安SIM×光回線の最安組み合わせ" },
+  { href: "/articles/au-set/", label: "auスマートバリュー完全ガイド" },
   { href: "/ranking/", label: "光回線おすすめランキング" },
 ];
 
 export default function PovoHikariPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
 
       <div className="bg-[var(--color-section-bg)]">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-          <Breadcrumb items={[{ label: "セット割ガイド", href: "/articles/" }, { label: "povo×光回線のおすすめ組み合わせ" }]} />
+          <Breadcrumb
+            items={[
+              { label: "セット割ガイド", href: "/articles/" },
+              { label: "povo×光回線のおすすめ組み合わせ" },
+            ]}
+          />
         </div>
       </div>
 
+      {/* ヒーロー */}
       <section className="bg-[var(--color-section-bg)] pb-12 pt-4">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <span className="inline-block px-3 py-1 text-xs font-semibold text-[var(--color-primary)] bg-[var(--color-primary-light)] rounded-full mb-4">2026年5月最新</span>
+          <span className="inline-block px-3 py-1 text-xs font-semibold text-[var(--color-primary)] bg-[var(--color-primary-light)] rounded-full mb-4">
+            2026年5月最新
+          </span>
           <h1 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-[var(--color-text)] leading-tight">
             povo×光回線のおすすめ組み合わせ
             <br className="hidden sm:block" />
             <span className="text-[var(--color-primary)]">セット割なしでも安い</span>
           </h1>
           <p className="mt-4 text-base text-[var(--color-text-light)] max-w-2xl mx-auto leading-relaxed">
-            povoにはセット割がないため、月額料金そのものが安い光回線を選ぶのがベスト。povo2.0の基本料0円を活かしたトータルコスト最安の組み合わせを紹介します。
+            povo2.0はauのオンライン専用プランのためセット割の対象外。だからこそ月額料金が安い光回線を選ぶことが重要です。トータルコストを最小化する最適な組み合わせを解説します。
           </p>
         </div>
       </section>
 
+      {/* povoの特徴 */}
       <section className="py-12 bg-white">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h2 className="text-xl sm:text-2xl font-bold text-[var(--color-text)] mb-4">povoユーザーが光回線を選ぶポイント</h2>
-          <div className="bg-[var(--color-primary-light)] rounded-lg border border-[var(--color-primary)]/20 p-6 mb-8">
-            <ul className="space-y-3">
-              <li className="flex items-start gap-2 text-sm text-[var(--color-text)]">
-                <span className="text-[var(--color-primary)] font-bold mt-0.5 shrink-0">1.</span>
-                <span><strong>セット割は使えない</strong>ので、光回線の月額料金そのものが安い回線を選ぶ</span>
-              </li>
-              <li className="flex items-start gap-2 text-sm text-[var(--color-text)]">
-                <span className="text-[var(--color-primary)] font-bold mt-0.5 shrink-0">2.</span>
-                <span><strong>povo2.0は基本料0円</strong>なので、自宅Wi-Fiメインならトッピング費用を最小限に抑えられる</span>
-              </li>
-              <li className="flex items-start gap-2 text-sm text-[var(--color-text)]">
-                <span className="text-[var(--color-primary)] font-bold mt-0.5 shrink-0">3.</span>
-                <span><strong>キャッシュバック・工事費無料</strong>など、初期費用の負担が少ない回線を優先</span>
-              </li>
-            </ul>
+          <h2 className="text-xl sm:text-2xl font-bold text-[var(--color-text)] mb-6">
+            povoの料金体系とセット割の現状
+          </h2>
+          <div className="bg-[var(--color-section-bg)] rounded-lg border border-[var(--color-border)] p-6 mb-6">
+            <h3 className="text-base font-bold text-[var(--color-text)] mb-4">povo2.0の料金プラン</h3>
+            <div className="overflow-x-auto">
+              <table className="w-full min-w-[500px] border-collapse text-sm">
+                <thead>
+                  <tr className="bg-[var(--color-primary)] text-white">
+                    <th className="px-3 py-2 text-left font-semibold">トッピング</th>
+                    <th className="px-3 py-2 text-center font-semibold">データ量</th>
+                    <th className="px-3 py-2 text-center font-semibold">料金</th>
+                    <th className="px-3 py-2 text-center font-semibold">有効期間</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr className="border-b border-[var(--color-border)] bg-white">
+                    <td className="px-3 py-2 text-[var(--color-text)]">基本料</td>
+                    <td className="px-3 py-2 text-center text-[var(--color-text)]">-</td>
+                    <td className="px-3 py-2 text-center text-[var(--color-primary)] font-bold">0円</td>
+                    <td className="px-3 py-2 text-center text-[var(--color-text)]">-</td>
+                  </tr>
+                  <tr className="border-b border-[var(--color-border)] bg-[var(--color-section-bg)]">
+                    <td className="px-3 py-2 text-[var(--color-text)]">データ追加1GB</td>
+                    <td className="px-3 py-2 text-center text-[var(--color-text)]">1GB</td>
+                    <td className="px-3 py-2 text-center text-[var(--color-text)]">390円</td>
+                    <td className="px-3 py-2 text-center text-[var(--color-text)]">7日間</td>
+                  </tr>
+                  <tr className="border-b border-[var(--color-border)] bg-white">
+                    <td className="px-3 py-2 text-[var(--color-text)]">データ追加3GB</td>
+                    <td className="px-3 py-2 text-center text-[var(--color-text)]">3GB</td>
+                    <td className="px-3 py-2 text-center text-[var(--color-text)]">990円</td>
+                    <td className="px-3 py-2 text-center text-[var(--color-text)]">30日間</td>
+                  </tr>
+                  <tr className="border-b border-[var(--color-border)] bg-[var(--color-section-bg)]">
+                    <td className="px-3 py-2 text-[var(--color-text)]">データ追加20GB</td>
+                    <td className="px-3 py-2 text-center text-[var(--color-text)]">20GB</td>
+                    <td className="px-3 py-2 text-center text-[var(--color-text)]">2,700円</td>
+                    <td className="px-3 py-2 text-center text-[var(--color-text)]">30日間</td>
+                  </tr>
+                  <tr className="border-b border-[var(--color-border)] bg-white">
+                    <td className="px-3 py-2 text-[var(--color-text)]">データ使い放題</td>
+                    <td className="px-3 py-2 text-center text-[var(--color-text)]">無制限</td>
+                    <td className="px-3 py-2 text-center text-[var(--color-text)]">330円</td>
+                    <td className="px-3 py-2 text-center text-[var(--color-text)]">24時間</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
           </div>
+          <div className="bg-amber-50 rounded-lg border border-amber-200 p-4">
+            <p className="text-sm text-[var(--color-text)] leading-relaxed">
+              <strong>重要：</strong>povo2.0はauスマートバリューの対象外です。auひかりやビッグローブ光などau系光回線と契約してもスマホ料金の割引は受けられません。そのため、光回線は純粋に月額料金と速度で選ぶことが最適な戦略になります。
+            </p>
+          </div>
+        </div>
+      </section>
 
-          <h2 className="text-xl sm:text-2xl font-bold text-[var(--color-text)] mb-6">povoユーザーにおすすめの光回線ランキング</h2>
+      {/* おすすめ光回線ランキング */}
+      <section className="py-12 bg-[var(--color-section-bg)]">
+        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+          <h2 className="text-xl sm:text-2xl font-bold text-[var(--color-text)] mb-6">
+            povoユーザーにおすすめの光回線
+          </h2>
           <div className="space-y-6">
             {hikariComparison.map((item) => (
-              <div key={item.rank} className={`bg-white rounded-lg border ${item.recommended ? "border-[var(--color-primary)]" : "border-[var(--color-border)]"} overflow-hidden`}>
-                <div className={`px-6 py-3 flex items-center justify-between ${item.recommended ? "bg-[var(--color-primary)]" : "bg-gray-100"}`}>
-                  <h3 className={`text-lg font-bold ${item.recommended ? "text-white" : "text-[var(--color-text)]"}`}>
-                    第{item.rank}位：{item.name}
-                  </h3>
-                  {item.recommended && <span className="text-xs bg-white text-[var(--color-primary)] px-2 py-1 rounded font-bold">おすすめ</span>}
+              <div key={item.rank} className="bg-white rounded-lg border border-[var(--color-border)] overflow-hidden">
+                <div className="bg-[var(--color-primary)] px-6 py-3 flex items-center gap-3">
+                  <span className="inline-flex items-center justify-center w-8 h-8 rounded-full bg-white text-[var(--color-primary)] text-sm font-bold">
+                    {item.rank}
+                  </span>
+                  <h3 className="text-lg font-bold text-white">{item.name}</h3>
                 </div>
                 <div className="p-6">
                   <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 mb-4">
                     <div>
                       <p className="text-xs text-[var(--color-text-light)]">マンション月額</p>
-                      <p className="text-lg font-bold text-[var(--color-text)]">{item.mansion}</p>
+                      <p className="text-sm font-bold text-[var(--color-text)]">{item.mansion}</p>
                     </div>
                     <div>
                       <p className="text-xs text-[var(--color-text-light)]">戸建て月額</p>
-                      <p className="text-lg font-bold text-[var(--color-text)]">{item.house}</p>
+                      <p className="text-sm font-bold text-[var(--color-text)]">{item.house}</p>
                     </div>
                     <div>
                       <p className="text-xs text-[var(--color-text-light)]">実測速度</p>
-                      <p className="text-lg font-bold text-[var(--color-text)]">{item.speed}</p>
+                      <p className="text-sm font-bold text-[var(--color-text)]">{item.speed}</p>
                     </div>
                     <div>
-                      <p className="text-xs text-[var(--color-text-light)]">特徴</p>
-                      <p className="text-sm text-[var(--color-text)]">{item.feature}</p>
+                      <p className="text-xs text-[var(--color-text-light)]">キャッシュバック</p>
+                      <p className="text-sm font-bold text-[var(--color-text)]">{item.cashback}</p>
                     </div>
                   </div>
+                  <p className="text-sm text-[var(--color-text-light)] leading-relaxed">{item.point}</p>
                 </div>
               </div>
             ))}
@@ -266,81 +334,145 @@ export default function PovoHikariPage() {
         </div>
       </section>
 
-      <section className="py-12 bg-[var(--color-section-bg)]">
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h2 className="text-xl sm:text-2xl font-bold text-[var(--color-text)] mb-6">povo2.0×光回線の月額シミュレーション</h2>
-          <div className="space-y-6">
-            {costSimulations.map((sim, i) => (
-              <div key={i} className="bg-white rounded-lg border border-[var(--color-border)] p-6">
-                <h3 className="text-base font-bold text-[var(--color-text)] mb-4">{sim.title}</h3>
-                <div className="space-y-2 mb-4">
-                  {sim.items.map((item, j) => (
-                    <div key={j} className="flex justify-between items-center text-sm">
-                      <span className="text-[var(--color-text)]">{item.label}</span>
-                      <span className="text-[var(--color-text)] font-semibold">{item.cost}</span>
-                    </div>
-                  ))}
-                  <div className="border-t border-[var(--color-border)] pt-2 flex justify-between items-center">
-                    <span className="text-[var(--color-primary)] font-bold">合計月額</span>
-                    <span className="text-xl font-bold text-[var(--color-primary)]">{sim.total}</span>
-                  </div>
-                </div>
-                <p className="text-xs text-[var(--color-text-light)]">{sim.note}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
+      {/* コストシミュレーション */}
       <section className="py-12 bg-white">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h2 className="text-xl sm:text-2xl font-bold text-[var(--color-text)] mb-6">povoから乗り換えた方がお得になるケース</h2>
-          <div className="bg-white rounded-lg border border-[var(--color-border)] p-6">
-            <div className="space-y-6">
-              <div>
-                <h3 className="text-base font-bold text-[var(--color-text)] mb-2">UQモバイル + auひかり（自宅セット割適用）</h3>
-                <p className="text-sm text-[var(--color-text-light)] leading-relaxed mb-3">
-                  月間データ使用量が多い方（20GB以上）は、UQモバイルのトクトクプランに乗り換えて自宅セット割を適用した方がお得になる場合があります。
-                </p>
-                <div className="overflow-x-auto">
-                  <table className="w-full border-collapse text-sm">
-                    <thead>
-                      <tr className="border-b border-[var(--color-border)]">
-                        <th className="px-3 py-2 text-left font-semibold text-[var(--color-text)]">組み合わせ</th>
-                        <th className="px-3 py-2 text-right font-semibold text-[var(--color-text)]">月額合計</th>
-                      </tr>
-                    </thead>
-                    <tbody>
-                      <tr className="border-b border-[var(--color-border)]">
-                        <td className="px-3 py-2 text-[var(--color-text)]">povo2.0（20GB）+ GMOとくとくBB光（マンション）</td>
-                        <td className="px-3 py-2 text-right text-[var(--color-text)]">6,473円</td>
-                      </tr>
-                      <tr className="border-b border-[var(--color-border)] bg-[var(--color-primary-light)]">
-                        <td className="px-3 py-2 text-[var(--color-primary)] font-bold">UQモバイル（トクトクプラン・セット割後）+ auひかり（マンション）</td>
-                        <td className="px-3 py-2 text-right text-[var(--color-primary)] font-bold">6,545円</td>
-                      </tr>
-                    </tbody>
-                  </table>
-                </div>
-                <p className="mt-2 text-xs text-[var(--color-text-light)]">※ ほぼ同額ですが、auひかりの方が速度が速い（実測520Mbps）ので、速度重視ならUQモバイル+auひかりの方がおすすめです。</p>
-              </div>
+          <h2 className="text-xl sm:text-2xl font-bold text-[var(--color-text)] mb-6">
+            月額料金シミュレーション（マンションの場合）
+          </h2>
+          <div className="overflow-x-auto -mx-4 sm:mx-0">
+            <table className="w-full min-w-[700px] border-collapse text-sm">
+              <thead>
+                <tr className="bg-[var(--color-primary)] text-white">
+                  <th className="px-3 py-3 text-left font-semibold">組み合わせ</th>
+                  <th className="px-3 py-3 text-center font-semibold">スマホ</th>
+                  <th className="px-3 py-3 text-center font-semibold">光回線</th>
+                  <th className="px-3 py-3 text-center font-semibold">合計</th>
+                  <th className="px-3 py-3 text-center font-semibold">備考</th>
+                </tr>
+              </thead>
+              <tbody>
+                {costSimulation.map((item, i) => (
+                  <tr key={i} className={`border-b border-[var(--color-border)] ${i % 2 === 0 ? "bg-white" : "bg-[var(--color-section-bg)]"}`}>
+                    <td className="px-3 py-3 text-[var(--color-text)] font-semibold">{item.label}</td>
+                    <td className="px-3 py-3 text-center text-[var(--color-text)]">{item.mobile}</td>
+                    <td className="px-3 py-3 text-center text-[var(--color-text)]">{item.hikari}</td>
+                    <td className="px-3 py-3 text-center text-[var(--color-primary)] font-bold">{item.total}</td>
+                    <td className="px-3 py-3 text-center text-xs text-[var(--color-text-light)]">{item.note}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="mt-4 text-xs text-[var(--color-text-light)]">
+            ※ 料金は税込表示です。光回線はマンションタイプの料金です。（2026年5月時点）
+          </p>
+        </div>
+      </section>
+
+      {/* povoユーザーの最適戦略 */}
+      <section className="py-12 bg-[var(--color-section-bg)]">
+        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+          <h2 className="text-xl sm:text-2xl font-bold text-[var(--color-text)] mb-6">
+            povoユーザーの光回線選びの最適戦略
+          </h2>
+          <div className="space-y-4">
+            <div className="bg-white rounded-lg border border-[var(--color-border)] p-6">
+              <h3 className="text-base font-bold text-[var(--color-primary)] mb-3">戦略1：コスト最小化</h3>
+              <p className="text-sm text-[var(--color-text)] leading-relaxed mb-3">
+                自宅では光回線のWi-Fiを使い、外出時は最小限のトッピングだけ購入。povo（3GB/990円）+ GMOとくとくBB光（3,773円）= 月額4,763円で通信費を最小化できます。
+              </p>
+              <p className="text-sm text-[var(--color-text-light)]">
+                おすすめ光回線：GMOとくとくBB光、楽天ひかり
+              </p>
+            </div>
+            <div className="bg-white rounded-lg border border-[var(--color-border)] p-6">
+              <h3 className="text-base font-bold text-[var(--color-primary)] mb-3">戦略2：速度重視</h3>
+              <p className="text-sm text-[var(--color-text)] leading-relaxed mb-3">
+                オンラインゲームや大容量ファイルの転送が多い方は、独自回線の高速光回線がおすすめ。セット割がない分、純粋に速度で選べるのがpovoの利点です。
+              </p>
+              <p className="text-sm text-[var(--color-text-light)]">
+                おすすめ光回線：NURO光（エリア内）、auひかり（エリア内）
+              </p>
+            </div>
+            <div className="bg-white rounded-lg border border-[var(--color-border)] p-6">
+              <h3 className="text-base font-bold text-[var(--color-primary)] mb-3">戦略3：乗り換え検討</h3>
+              <p className="text-sm text-[var(--color-text)] leading-relaxed mb-3">
+                家族がauやUQモバイルを使っている場合、自分もUQモバイルに乗り換えてセット割を活用する方がお得になるケースがあります。家族3人以上なら特に検討の価値があります。
+              </p>
+              <p className="text-sm text-[var(--color-text-light)]">
+                おすすめ：UQモバイル + auひかり or ビッグローブ光
+              </p>
             </div>
           </div>
         </div>
       </section>
 
+      {/* povo活用のコツ */}
+      <section className="py-12 bg-white">
+        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+          <h2 className="text-xl sm:text-2xl font-bold text-[var(--color-text)] mb-6">
+            光回線と組み合わせたpovoの賢い活用法
+          </h2>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div className="bg-[var(--color-section-bg)] rounded-lg border border-[var(--color-border)] p-6">
+              <h3 className="text-base font-bold text-[var(--color-text)] mb-3">在宅ワーク中心の方</h3>
+              <ul className="space-y-2 text-sm text-[var(--color-text)]">
+                <li className="flex items-start gap-2">
+                  <span className="text-[var(--color-primary)] font-bold mt-0.5 shrink-0">1</span>
+                  自宅では光回線Wi-Fiを常時利用
+                </li>
+                <li className="flex items-start gap-2">
+                  <span className="text-[var(--color-primary)] font-bold mt-0.5 shrink-0">2</span>
+                  外出時はpovo 1GB（390円/7日間）で十分
+                </li>
+                <li className="flex items-start gap-2">
+                  <span className="text-[var(--color-primary)] font-bold mt-0.5 shrink-0">3</span>
+                  月のスマホ代は390〜780円程度に抑制
+                </li>
+              </ul>
+            </div>
+            <div className="bg-[var(--color-section-bg)] rounded-lg border border-[var(--color-border)] p-6">
+              <h3 className="text-base font-bold text-[var(--color-text)] mb-3">外出が多い方</h3>
+              <ul className="space-y-2 text-sm text-[var(--color-text)]">
+                <li className="flex items-start gap-2">
+                  <span className="text-[var(--color-primary)] font-bold mt-0.5 shrink-0">1</span>
+                  自宅では光回線Wi-Fiで大容量通信
+                </li>
+                <li className="flex items-start gap-2">
+                  <span className="text-[var(--color-primary)] font-bold mt-0.5 shrink-0">2</span>
+                  外出時はpovo 20GB（2,700円/30日間）
+                </li>
+                <li className="flex items-start gap-2">
+                  <span className="text-[var(--color-primary)] font-bold mt-0.5 shrink-0">3</span>
+                  出張日だけ「使い放題24h」（330円）追加
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* FAQ */}
       <section className="py-12 bg-[var(--color-section-bg)]">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h2 className="text-xl sm:text-2xl font-bold text-[var(--color-text)] mb-6">povo×光回線のよくある質問</h2>
+          <h2 className="text-xl sm:text-2xl font-bold text-[var(--color-text)] mb-6">
+            povo×光回線のよくある質問
+          </h2>
           <div className="space-y-4">
             {faqs.map((faq, i) => (
-              <details key={i} className="bg-white rounded-lg border border-[var(--color-border)] overflow-hidden group">
-                <summary className="px-6 py-4 cursor-pointer font-semibold text-sm text-[var(--color-text)] hover:bg-[var(--color-section-bg)] transition-colors list-none flex items-center justify-between">
+              <details
+                key={i}
+                className="bg-white rounded-lg border border-[var(--color-border)] overflow-hidden group"
+              >
+                <summary className="px-6 py-4 cursor-pointer font-semibold text-sm text-[var(--color-text)] hover:bg-[#f8fafb] transition-colors list-none flex items-center justify-between">
                   <span>Q. {faq.q}</span>
                   <span className="text-[var(--color-primary)] text-lg ml-4 shrink-0 group-open:rotate-45 transition-transform">+</span>
                 </summary>
                 <div className="px-6 pb-4">
-                  <p className="text-sm text-[var(--color-text-light)] leading-relaxed">A. {faq.a}</p>
+                  <p className="text-sm text-[var(--color-text-light)] leading-relaxed">
+                    A. {faq.a}
+                  </p>
                 </div>
               </details>
             ))}
@@ -348,41 +480,41 @@ export default function PovoHikariPage() {
         </div>
       </section>
 
+      {/* 関連記事 */}
       <section className="py-12 bg-white">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h2 className="text-xl sm:text-2xl font-bold text-[var(--color-text)] mb-6">まとめ：povoユーザーの光回線選びの結論</h2>
-          <div className="bg-white rounded-lg border border-[var(--color-border)] p-6">
-            <p className="text-sm text-[var(--color-text)] leading-relaxed mb-4">
-              povo2.0にはセット割がないため、光回線は月額料金そのものが安い回線を選ぶのが正解です。おすすめはGMOとくとくBB光（マンション3,773円・戸建て4,818円）で、povo2.0の3GBトッピング（990円）と合わせて月額4,763円〜に抑えられます。
-            </p>
-            <p className="text-sm text-[var(--color-text)] leading-relaxed mb-4">
-              契約の縛りを嫌う方にはenひかり（違約金0円）、速度を重視する方はUQモバイルに乗り換えてauひかり+自宅セット割も検討してみてください。
-            </p>
-            <p className="text-sm text-[var(--color-text)] leading-relaxed">
-              povo2.0は自宅にWi-Fi環境があれば最強の節約スマホ。光回線とのコンビネーションで通信費を最小限に抑えましょう。
-            </p>
-          </div>
-        </div>
-      </section>
-
-      <section className="py-12 bg-[var(--color-section-bg)]">
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h2 className="text-xl sm:text-2xl font-bold text-[var(--color-text)] mb-6">関連記事</h2>
+          <h2 className="text-xl sm:text-2xl font-bold text-[var(--color-text)] mb-6">
+            関連記事
+          </h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             {relatedPages.map((page, i) => (
-              <Link key={i} href={page.href} className="block bg-white rounded-lg border border-[var(--color-border)] p-4 hover:bg-[#f8fafb] transition-colors">
-                <span className="text-sm font-semibold text-[var(--color-primary)]">{page.label}</span>
+              <Link
+                key={i}
+                href={page.href}
+                className="block bg-[var(--color-section-bg)] rounded-lg border border-[var(--color-border)] p-4 hover:bg-[#f8fafb] transition-colors"
+              >
+                <span className="text-sm font-semibold text-[var(--color-primary)]">
+                  {page.label}
+                </span>
               </Link>
             ))}
           </div>
         </div>
       </section>
 
+      {/* CTA */}
       <section className="py-12 bg-gradient-to-r from-[var(--color-primary)] to-[var(--color-primary-dark)]">
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h2 className="text-xl sm:text-2xl font-bold text-white mb-4">光回線の詳細比較をチェック</h2>
-          <p className="text-sm text-emerald-100 mb-6">主要光回線の月額料金・速度・キャッシュバックを一覧比較できます。</p>
-          <Link href="/ranking/" className="inline-flex items-center justify-center px-6 py-3 text-sm font-semibold text-[var(--color-primary)] bg-white hover:bg-emerald-50 rounded-lg transition-colors">
+          <h2 className="text-xl sm:text-2xl font-bold text-white mb-4">
+            光回線の詳細比較をチェック
+          </h2>
+          <p className="text-sm text-emerald-100 mb-6">
+            主要光回線の月額料金・速度・キャッシュバックを一覧で比較できます。
+          </p>
+          <Link
+            href="/ranking/"
+            className="inline-flex items-center justify-center px-6 py-3 text-sm font-semibold text-[var(--color-primary)] bg-white hover:bg-emerald-50 rounded-lg transition-colors"
+          >
             光回線おすすめランキングを見る
           </Link>
         </div>
